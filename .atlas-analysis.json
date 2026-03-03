@@ -1,0 +1,73 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "MA2 Plugins",
+  "projectDescription": "A collection of Lua plugins for GrandMA2 lighting control systems that automate color management, pulse generation, and wave effects.",
+  "theme": "aspen",
+  "primaryColor": "#FF6B35",
+  "lightColor": "#FFA07A",
+  "darkColor": "#CC4422",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/color-picker-update",
+              "plugins/pulse-generator",
+              "plugins/pulse-wave-generator",
+              "plugins/flyout-width",
+              "plugins/color-sweep-update"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/plugin-installation",
+              "guides/working-with-groups",
+              "guides/sequence-management",
+              "guides/best-practices"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Functions",
+            "pages": [
+              "api/grandma-api",
+              "api/helper-functions",
+              "api/matricks"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Color Picker Update - Automated color preset and sequence creation",
+    "Pulse Generator - Dynamic pulse effect generation with configurable timing",
+    "Pulse Wave Generator - Advanced wave effects with directional control",
+    "Flyout Width - Quick effect width adjustment utility",
+    "Delay Sweep Management - Automated delay time preset generation"
+  ],
+  "publicApiSurface": [
+    "ColorPickerUpdate_Start()",
+    "PulseGen_Start()",
+    "PulseWaveGen_Start()",
+    "PWG_Cleanup()",
+    "main() - Color Sweep Update",
+    "cleanup() - Color Sweep Update"
+  ]
+}

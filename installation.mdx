@@ -64,17 +64,17 @@ The XML file tells GrandMA2 about the plugin's metadata and which Lua file to ex
     Find your console's plugin directory. The location varies by platform:
     
     **On Console:**
-    ```
+    ```plaintext
     /grandMA2/gma2_V_X.X.X/plugins/
     ```
     
     **On Windows (onPC):**
-    ```
+    ```plaintext
     C:\ProgramData\MA Lighting Technologies\grandma\gma2_V_X.X.X\plugins\
     ```
     
     **On Mac (onPC):**
-    ```
+    ```plaintext
     ~/MALightingTechnology/gma2/gma2_V_X.X.X/plugins/
     ```
     
@@ -98,7 +98,7 @@ The XML file tells GrandMA2 about the plugin's metadata and which Lua file to ex
   <Step title="Import the Plugin">
     From the GrandMA2 command line, import the plugin:
     
-    ```
+    ```bash
     Import "ColorPickerUpdate.xml" At Plugin [index]
     ```
     
@@ -147,14 +147,14 @@ If you prefer not to access the file system directly:
   
   <Step title="Select USB Drive">
     On the console:
-    ```
+    ```bash
     SelectDrive [USB drive number]
     ```
   </Step>
   
   <Step title="Import Each Plugin">
     Import each plugin from the USB:
-    ```
+    ```bash
     Import "ColorPickerUpdate.xml" At Plugin 1
     Import "PulseGenerator.xml" At Plugin 2
     Import "PulseWaveGen.xml" At Plugin 3
@@ -186,7 +186,7 @@ If you prefer not to access the file system directly:
 
 ### Index Conflict
 
-```
+```plaintext
 Plugin index already in use
 ```
 
@@ -216,7 +216,7 @@ Now that your plugins are installed, try running your first plugin:
 To remove a plugin:
 
 1. Delete the plugin from the pool:
-   ```
+   ```bash
    Delete Plugin [index]
    ```
 
